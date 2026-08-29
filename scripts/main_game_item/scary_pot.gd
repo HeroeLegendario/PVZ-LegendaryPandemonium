@@ -1,7 +1,7 @@
 extends MainGameItemBase
 class_name ScaryPot
 
-const SCARY_POT_WATER = preload("uid://bcaaxvox84hq5")
+const SCARY_POT_WATER = preload("")
 ## 罐子类型
 enum E_PotType{
 	Random,	## 随机罐子

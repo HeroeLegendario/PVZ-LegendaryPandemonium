@@ -87,5 +87,3 @@ func _on_item_button_3_pressed() -> void:
 ## 点击用户更新时
 func _on_button_update_user_pressed() -> void:
 	user.visible = true
-
-

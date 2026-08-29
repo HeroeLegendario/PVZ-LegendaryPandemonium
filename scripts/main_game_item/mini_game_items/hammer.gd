@@ -118,4 +118,3 @@ func hammer_zombie():
 	get_parent().add_child(new_pow)
 	await get_tree().create_timer(0.5).timeout
 	new_pow.queue_free()
-

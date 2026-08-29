@@ -1,91 +1,22 @@
 [gd_scene format=3 uid="uid://dc1xvxus2co66"]
 
 [ext_resource type="Script" uid="uid://dkbq8o27gtu37" path="res://scripts/ui/start_menu/start_menu_root.gd" id="1_2isde"]
-[ext_resource type="Texture2D" uid="uid://cd1em7514pqef" path="res://assets/image/ui/ui_start_menu/SelectorScreen_BG.jpg" id="1_s2p02"]
-[ext_resource type="Texture2D" uid="uid://s50psykd6k1t" path="res://assets/image/ui/ui_start_menu/SelectorScreen_BG_Right.png" id="2_j2mjb"]
-[ext_resource type="Texture2D" uid="uid://dxwjoggjnramu" path="res://assets/image/ui/ui_start_menu/SelectorScreen_BG_Center.png" id="2_jjhxv"]
-[ext_resource type="Texture2D" uid="uid://cl2tgson8w7c7" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Cloud1.png" id="2_xll4c"]
-[ext_resource type="AudioStream" uid="uid://bhwjr5o1d2cb8" path="res://assets/audio/BGM/start_menu_bgm.mp3" id="2_yl4bl"]
-[ext_resource type="Texture2D" uid="uid://drbnues8jmlse" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Cloud2.png" id="3_2isde"]
-[ext_resource type="Texture2D" uid="uid://bweanewc7021q" path="res://assets/image/ui/ui_start_menu/SelectorScreen_StartAdventure_Button1.png" id="3_jrmm2"]
-[ext_resource type="Texture2D" uid="uid://du6dgpribm2vw" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Cloud4.png" id="4_at8of"]
-[ext_resource type="Texture2D" uid="uid://yhsrg3xe463w" path="res://assets/image/ui/ui_start_menu/SelectorScreen_StartAdventure_Highlight.png" id="4_qq5l0"]
-[ext_resource type="Texture2D" uid="uid://cxg4u0r2mhy32" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Cloud5.png" id="5_fbvip"]
 [ext_resource type="Script" uid="uid://parybxg7tb1k" path="res://scripts/ui/PVZ_button_base.gd" id="5_j2mjb"]
-[ext_resource type="BitMap" uid="uid://dait70qma6c1u" path="res://assets/image/ui/ui_start_menu/SelectorScreen_StartAdventure_Button1_Mask.png" id="5_jrmm2"]
-[ext_resource type="Texture2D" uid="uid://dbp3mh6ihyl5g" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Cloud6.png" id="6_qphvj"]
-[ext_resource type="Texture2D" uid="uid://vue1u5my8uq5" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Cloud7.png" id="7_6enlx"]
-[ext_resource type="Texture2D" uid="uid://ddtj1p0m4vc5p" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Survival_button.png" id="7_udhvq"]
-[ext_resource type="Texture2D" uid="uid://bi2gixoipald4" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Survival_highlight.png" id="8_kfgfy"]
-[ext_resource type="BitMap" uid="uid://bfavwrykaa6kh" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Survival_button_Mask.png" id="9_cppkq"]
-[ext_resource type="Texture2D" uid="uid://i4nwttep0g64" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Challenges_button.png" id="10_intoo"]
-[ext_resource type="Texture2D" uid="uid://dw6dwfa4si12v" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Challenges_highlight.png" id="11_kjwot"]
-[ext_resource type="BitMap" uid="uid://bqs3fvtgj7ub2" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Challenges_button_Mask.png" id="12_sb5fe"]
-[ext_resource type="Texture2D" uid="uid://dyq7okcnlnigd" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Vasebreaker_button.png" id="13_f134t"]
-[ext_resource type="Texture2D" uid="uid://kwu0okl012tv" path="res://assets/image/ui/ui_start_menu/SelectorScreen_vasebreaker_highlight.png" id="14_614ej"]
-[ext_resource type="BitMap" uid="uid://g4wl1of4q8sx" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Vasebreaker_button_Mask.png" id="15_k7y68"]
-[ext_resource type="Texture2D" uid="uid://guonyleqdb0g" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Flower1.png" id="16_oe188"]
-[ext_resource type="BitMap" uid="uid://6aej6sucjx4a" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Flower1_Mask.png" id="17_bkc8k"]
-[ext_resource type="Texture2D" uid="uid://jxspeykurniq" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Flower2.png" id="18_p37de"]
-[ext_resource type="BitMap" uid="uid://bndwnonimphr5" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Flower2_Mask.png" id="19_0gy64"]
-[ext_resource type="Texture2D" uid="uid://csp3ona16nnrp" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Flower3.png" id="20_rdc4m"]
-[ext_resource type="BitMap" uid="uid://w2jtfego7tpg" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Flower3_Mask.png" id="21_we678"]
-[ext_resource type="Texture2D" uid="uid://c507rl01uyqmg" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Options1.png" id="22_fkqsy"]
-[ext_resource type="Texture2D" uid="uid://bm2w5mn3oskys" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Options2.png" id="23_c836s"]
-[ext_resource type="Texture2D" uid="uid://bcbh8nxk0eyxb" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Help1.png" id="24_2ir4x"]
-[ext_resource type="Texture2D" uid="uid://8rgyovu881ui" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Help2.png" id="25_0it6s"]
-[ext_resource type="Texture2D" uid="uid://bn2nx3r7lb3qn" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Quit1.png" id="26_0sp34"]
-[ext_resource type="Texture2D" uid="uid://dgtn0ijtgsxu" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Quit2.png" id="27_jjhxv"]
-[ext_resource type="Texture2D" uid="uid://ccx3fdicdur3a" path="res://assets/image/ui/ui_start_menu/SelectorScreen_ZenGarden.png" id="28_0sp34"]
 [ext_resource type="Script" uid="uid://dcleglawsa2mw" path="res://scripts/start_menu/start_menu_flower_button.gd" id="28_lvy6c"]
-[ext_resource type="Texture2D" uid="uid://ncavqnta7rdx" path="res://assets/image/ui/ui_start_menu/SelectorScreen_ZenGardenHighlight.png" id="29_jjhxv"]
-[ext_resource type="BitMap" uid="uid://c6dx0o3boywqr" path="res://assets/image/ui/ui_start_menu/SelectorScreen_ZenGarden_Mask.png" id="30_3w04d"]
-[ext_resource type="Texture2D" uid="uid://cl31cxpwg5y84" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Almanac.png" id="31_sxpcx"]
-[ext_resource type="Texture2D" uid="uid://b2fq50reclr1l" path="res://assets/image/ui/ui_start_menu/SelectorScreen_AlmanacHighlight.png" id="32_ortyp"]
-[ext_resource type="BitMap" uid="uid://dmojvwlyh8417" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Almanac_Mask.png" id="33_qniwh"]
-[ext_resource type="Texture2D" uid="uid://dup7h3yp7mvuw" path="res://assets/image/ui/ui_start_menu/SelectorScreen_BG_Left.png" id="37_at8of"]
-[ext_resource type="Texture2D" uid="uid://54rpfashjbpk" path="res://assets/image/garden/plantspeechbubble.png" id="41_l67l0"]
 [ext_resource type="Script" uid="uid://i4n5co3domph" path="res://scripts/start_menu/garden_water_flag.gd" id="42_lvy6c"]
-[ext_resource type="Texture2D" uid="uid://ce2m54cahv50v" path="res://assets/image/garden/waterdrop.png" id="43_sa52e"]
-[ext_resource type="Texture2D" uid="uid://bilk171gldfxp" path="res://assets/reanim/PotatoMine_rock3.png" id="44_wymjr"]
-[ext_resource type="Texture2D" uid="uid://bjkgc0td8i23h" path="res://assets/reanim/sprout_body.png" id="45_ojqr6"]
-[ext_resource type="Texture2D" uid="uid://cjcxcoyiynd74" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Leaves.png" id="46_i4128"]
-[ext_resource type="Texture2D" uid="uid://ck7klwgfbu35w" path="res://assets/reanim/sprout_body1.png" id="46_ito2j"]
-[ext_resource type="Texture2D" uid="uid://cts63qpxp3gme" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Leaf1.png" id="47_2k56d"]
-[ext_resource type="Texture2D" uid="uid://kigsuqanr648" path="res://assets/reanim/sprout_body2.png" id="47_nu6d8"]
-[ext_resource type="Texture2D" uid="uid://cbb7ey5xtmefw" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Leaf2.png" id="48_10pji"]
-[ext_resource type="Texture2D" uid="uid://co2k82lctyh32" path="res://assets/reanim/PotatoMine_rock1.png" id="48_altii"]
-[ext_resource type="Texture2D" uid="uid://x5esr2uunpao" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Leaf3.png" id="49_8optn"]
-[ext_resource type="Texture2D" uid="uid://c620ijywrq2sl" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Leaf4.png" id="50_sch2t"]
-[ext_resource type="Texture2D" uid="uid://rq2ssd2a40lc" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Leaf5.png" id="51_63h8x"]
-[ext_resource type="Texture2D" uid="uid://nufi5fifmvu1" path="res://assets/image/ui/ui_start_menu/SelectorScreen_WoodSign1.png" id="52_63h8x"]
-[ext_resource type="Texture2D" uid="uid://up3tsdg4wlss" path="res://assets/image/ui/ui_start_menu/SelectorScreen_WoodSign2.png" id="53_ry5e1"]
-[ext_resource type="Texture2D" uid="uid://xsu0epbjdx8o" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Store.png" id="53_wymjr"]
-[ext_resource type="FontFile" uid="uid://dqb8lum530s2f" path="res://assets/fonts/方正少儿_GBK.ttf" id="54_343qg"]
-[ext_resource type="Texture2D" uid="uid://c7hm6tgjy1fbs" path="res://assets/image/ui/ui_start_menu/SelectorScreen_StoreHighlight.png" id="54_ojqr6"]
-[ext_resource type="Texture2D" uid="uid://b0b3qkcasp6py" path="res://assets/image/ui/ui_start_menu/SelectorScreen_WoodSign2_press.png" id="54_yl4bl"]
-[ext_resource type="BitMap" uid="uid://mu5gublnox4q" path="res://assets/image/ui/ui_start_menu/SelectorScreen_WoodSign2_Mask.png" id="55_31n4o"]
-[ext_resource type="BitMap" uid="uid://cra43htuprgvi" path="res://assets/image/ui/ui_start_menu/SelectorScreen_Store_Mask.png" id="55_ito2j"]
-[ext_resource type="Texture2D" uid="uid://bttkqw7l87kyw" path="res://assets/image/ui/ui_start_menu/SelectorScreen_WoodSign3.png" id="56_b7wor"]
 [ext_resource type="PackedScene" uid="uid://cp0kgnsx20pyh" path="res://scenes/ui/dialog.tscn" id="57_ry5e1"]
 [ext_resource type="PackedScene" uid="uid://cngkuh03v6yty" path="res://scenes/ui/dialog_confirm.tscn" id="58_confirm"]
 [ext_resource type="Theme" uid="uid://em12la0rqibq" path="res://data/PVZ_theme.tres" id="59_e0j7q"]
-[ext_resource type="Texture2D" uid="uid://toxyk2jadqam" path="res://assets/image/ui/ui_main_game_menu/option_dialog.png" id="60_343qg"]
 [ext_resource type="Script" uid="uid://batxx0jfofa74" path="res://scripts/ui/start_menu/start_menu_option_dialog.gd" id="61_pnpk5"]
-[ext_resource type="Texture2D" uid="uid://blge6mwmus5fv" path="res://assets/image/ui/ui_main_game_menu/btn_dialog_back_2.png" id="62_5qe3w"]
 [ext_resource type="PackedScene" uid="uid://5v0fdtao52jl" path="res://scenes/main/control_canvas_layer.tscn" id="62_e0j7q"]
 [ext_resource type="Script" uid="uid://byfoq607wecwj" path="res://scripts/start_menu/wood_sign.gd" id="63_gis02"]
-[ext_resource type="BitMap" uid="uid://bhg7gejfpw036" path="res://assets/image/ui/ui_main_game_menu/btn_dialog_back_2_mask.png" id="63_xxpiq"]
 [ext_resource type="Script" uid="uid://61qhr6plpibr" path="res://scripts/start_menu/user.gd" id="75_altii"]
-[ext_resource type="Texture2D" uid="uid://dsobv4ixy06yp" path="res://assets/image/ui/ui_main_game_menu/UI_BG/combined_result.png" id="75_ito2j"]
-[ext_resource type="Texture2D" uid="uid://bcq3pj58odr4i" path="res://assets/image/ui/ui_main_game_menu/UI_BG_original/dialog_header.png" id="76_nu6d8"]
-[ext_resource type="Texture2D" uid="uid://b48l4yjq0j5mo" path="res://assets/image/ui/ui_main_game_menu/UI_BG/button_BG.png" id="77_nu6d8"]
 [ext_resource type="Script" uid="uid://bubdoydqtlc6d" path="res://scripts/start_menu/panel_create_new_user.gd" id="79_xqlaa"]
 [ext_resource type="Script" uid="uid://b6dhsamdijupk" path="res://scripts/start_menu/panel_rename_user.gd" id="81_dj5t5"]
 [ext_resource type="Script" uid="uid://cwusfudks6mhf" path="res://scripts/ui/dialog_error.gd" id="82_krdmy"]
-[ext_resource type="Texture2D" uid="uid://ctpsdjku0juuj" path="res://assets/image/ui/ui_start_menu/Present.png" id="83_tf8pn"]
-[ext_resource type="BitMap" uid="uid://d3xxtmghn6vi4" path="res://assets/image/ui/ui_start_menu/Present_mask.png" id="84_mpctx"]
-[ext_resource type="Texture2D" uid="uid://dygmxfnai40iw" path="res://assets/image/ui/ui_start_menu/PresentOpen.png" id="84_x7dp7"]
+
+[sub_resource type="Resource" id="Resource_ilklu"]
+metadata/__load_path__ = "res://assets/audio/BGM/start_menu_bgm.mp3"
 
 [sub_resource type="Animation" id="Animation_xll4c"]
 resource_name = "Idle"
@@ -1289,14 +1220,12 @@ func _on_mouse_exited() -> void:
 "
 
 [sub_resource type="LabelSettings" id="LabelSettings_x7dp7"]
-font = ExtResource("54_343qg")
 font_size = 19
 font_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_343qg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_xqlaa"]
-font = ExtResource("54_343qg")
 font_color = Color(1, 1, 0.62352943, 1)
 
 [sub_resource type="Animation" id="Animation_63h8x"]
@@ -1409,14 +1338,12 @@ _data = {
 }
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_altii"]
-texture = ExtResource("75_ito2j")
 texture_margin_left = 60.0
 texture_margin_top = 60.0
 texture_margin_right = 60.0
 texture_margin_bottom = 130.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_ito2j"]
-font = ExtResource("54_343qg")
 font_size = 34
 font_color = Color(0.9071311, 0.7868838, 7.70092e-07, 1)
 
@@ -1424,18 +1351,15 @@ font_color = Color(0.9071311, 0.7868838, 7.70092e-07, 1)
 bg_color = Color(0.09019608, 0.09411765, 0.13725491, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_gis02"]
-font = ExtResource("54_343qg")
 font_size = 24
 font_color = Color(1, 1, 0, 1)
 shadow_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_altii"]
-font = ExtResource("54_343qg")
 font_size = 21
 font_color = Color(0, 1, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_dj5t5"]
-font = ExtResource("54_343qg")
 font_size = 24
 font_color = Color(0.9071311, 0.7868838, 7.70092e-07, 1)
 
@@ -1465,7 +1389,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("59_e0j7q")
 script = ExtResource("1_2isde")
-bgm = ExtResource("2_yl4bl")
+bgm = SubResource("Resource_ilklu")
 
 [node name="BG" type="TextureRect" parent="." unique_id=1195158219]
 layout_mode = 1
@@ -1475,7 +1399,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-texture = ExtResource("1_s2p02")
 
 [node name="Cloud" type="Control" parent="." unique_id=108357916]
 layout_mode = 1
@@ -1502,7 +1425,6 @@ offset_bottom = 96.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 0.515888
-texture = ExtResource("2_xll4c")
 
 [node name="TextureRect2" type="TextureRect" parent="Cloud" unique_id=1517727834]
 layout_mode = 1
@@ -1518,7 +1440,6 @@ offset_bottom = -29.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 0.574227
-texture = ExtResource("3_2isde")
 
 [node name="TextureRect4" type="TextureRect" parent="Cloud" unique_id=1248550115]
 layout_mode = 1
@@ -1534,7 +1455,6 @@ offset_bottom = -10.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 0.131762
-texture = ExtResource("4_at8of")
 
 [node name="TextureRect5" type="TextureRect" parent="Cloud" unique_id=1047659905]
 layout_mode = 1
@@ -1550,7 +1470,6 @@ offset_bottom = 694.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = 2.64718
-texture = ExtResource("5_fbvip")
 
 [node name="TextureRect6" type="TextureRect" parent="Cloud" unique_id=1219968261]
 layout_mode = 1
@@ -1566,7 +1485,6 @@ offset_bottom = 755.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = -2.43669
-texture = ExtResource("6_qphvj")
 
 [node name="TextureRect7" type="TextureRect" parent="Cloud" unique_id=779410464]
 layout_mode = 1
@@ -1582,7 +1500,6 @@ offset_bottom = 650.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = -1.91408
-texture = ExtResource("7_6enlx")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Cloud" unique_id=1557290486]
 libraries/ = SubResource("AnimationLibrary_2k56d")
@@ -1602,7 +1519,6 @@ offset_bottom = 0.00048828125
 grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
-texture = ExtResource("2_jjhxv")
 
 [node name="BG_Left" type="TextureRect" parent="." unique_id=1417766778]
 layout_mode = 1
@@ -1614,7 +1530,6 @@ offset_right = 476.0
 offset_bottom = 340.0
 grow_vertical = 2
 mouse_filter = 2
-texture = ExtResource("37_at8of")
 
 [node name="BG_Right" type="TextureRect" parent="." unique_id=1991353442]
 layout_mode = 1
@@ -1630,7 +1545,6 @@ offset_bottom = 510.0
 grow_horizontal = 0
 grow_vertical = 0
 mouse_filter = 2
-texture = ExtResource("2_j2mjb")
 
 [node name="Menu" type="Control" parent="BG_Right" unique_id=1353079128]
 layout_mode = 1
@@ -1652,10 +1566,6 @@ offset_right = -58.0
 offset_bottom = 160.0
 grow_horizontal = 0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("3_jrmm2")
-texture_pressed = ExtResource("4_qq5l0")
-texture_hover = ExtResource("4_qq5l0")
-texture_click_mask = ExtResource("5_jrmm2")
 script = ExtResource("5_j2mjb")
 
 [node name="Button2" type="TextureButton" parent="BG_Right/Menu" unique_id=328292847]
@@ -1669,10 +1579,6 @@ offset_right = -61.0
 offset_bottom = 265.0
 grow_horizontal = 0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("7_udhvq")
-texture_pressed = ExtResource("8_kfgfy")
-texture_hover = ExtResource("8_kfgfy")
-texture_click_mask = ExtResource("9_cppkq")
 script = ExtResource("5_j2mjb")
 
 [node name="Button3" type="TextureButton" parent="BG_Right/Menu" unique_id=557463343]
@@ -1686,10 +1592,6 @@ offset_right = -57.0
 offset_bottom = 355.0
 grow_horizontal = 0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("10_intoo")
-texture_pressed = ExtResource("11_kjwot")
-texture_hover = ExtResource("11_kjwot")
-texture_click_mask = ExtResource("12_sb5fe")
 script = ExtResource("5_j2mjb")
 
 [node name="Button4" type="TextureButton" parent="BG_Right/Menu" unique_id=1000885998]
@@ -1703,10 +1605,6 @@ offset_right = -62.0
 offset_bottom = 429.0
 grow_horizontal = 0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("13_f134t")
-texture_pressed = ExtResource("14_614ej")
-texture_hover = ExtResource("14_614ej")
-texture_click_mask = ExtResource("15_k7y68")
 script = ExtResource("5_j2mjb")
 
 [node name="Flower" type="Control" parent="BG_Right" unique_id=321955551]
@@ -1732,10 +1630,6 @@ offset_right = 169.0
 offset_bottom = 49.0
 pivot_offset = Vector2(21, 28)
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("16_oe188")
-texture_pressed = ExtResource("16_oe188")
-texture_hover = ExtResource("16_oe188")
-texture_click_mask = ExtResource("17_bkc8k")
 script = ExtResource("28_lvy6c")
 
 [node name="Button2" type="TextureButton" parent="BG_Right/Flower" unique_id=132857899]
@@ -1747,10 +1641,6 @@ offset_bottom = 57.0
 rotation = 0.293139
 pivot_offset = Vector2(22.3893, 19.4856)
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("18_p37de")
-texture_pressed = ExtResource("18_p37de")
-texture_hover = ExtResource("18_p37de")
-texture_click_mask = ExtResource("19_0gy64")
 script = ExtResource("28_lvy6c")
 
 [node name="Button3" type="TextureButton" parent="BG_Right/Flower" unique_id=1743611085]
@@ -1760,10 +1650,6 @@ offset_top = 23.0
 offset_right = 230.0
 offset_bottom = 76.0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("20_rdc4m")
-texture_pressed = ExtResource("20_rdc4m")
-texture_hover = ExtResource("20_rdc4m")
-texture_click_mask = ExtResource("21_we678")
 script = ExtResource("28_lvy6c")
 
 [node name="Option" type="Control" parent="BG_Right" unique_id=1553159727]
@@ -1788,9 +1674,6 @@ offset_top = 64.99963
 offset_right = 91.0
 offset_bottom = 97.99963
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("22_fkqsy")
-texture_pressed = ExtResource("23_c836s")
-texture_hover = ExtResource("23_c836s")
 script = ExtResource("5_j2mjb")
 
 [node name="TextureButton2" type="TextureButton" parent="BG_Right/Option" unique_id=1448240739]
@@ -1800,9 +1683,6 @@ offset_top = 98.0
 offset_right = 149.0
 offset_bottom = 124.0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("24_2ir4x")
-texture_pressed = ExtResource("25_0it6s")
-texture_hover = ExtResource("25_0it6s")
 script = ExtResource("5_j2mjb")
 
 [node name="TextureButton3" type="TextureButton" parent="BG_Right/Option" unique_id=601669848]
@@ -1812,9 +1692,6 @@ offset_top = 85.0
 offset_right = 218.0
 offset_bottom = 116.0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("26_0sp34")
-texture_pressed = ExtResource("27_jjhxv")
-texture_hover = ExtResource("27_jjhxv")
 script = ExtResource("5_j2mjb")
 
 [node name="Item" type="Control" parent="BG_Right" unique_id=1708783652]
@@ -1839,10 +1716,6 @@ offset_top = -11.000366
 offset_right = 216.0
 offset_bottom = 151.99963
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("28_0sp34")
-texture_pressed = ExtResource("29_jjhxv")
-texture_hover = ExtResource("29_jjhxv")
-texture_click_mask = ExtResource("30_3w04d")
 script = ExtResource("5_j2mjb")
 
 [node name="GardenConditionFlag" type="TextureRect" parent="BG_Right/Item/TextureButton" unique_id=750186919]
@@ -1851,7 +1724,6 @@ offset_left = 102.371
 offset_top = 32.2858
 offset_right = 152.371
 offset_bottom = 82.2858
-texture = ExtResource("41_l67l0")
 script = ExtResource("42_lvy6c")
 
 [node name="Water" type="TextureRect" parent="BG_Right/Item/TextureButton/GardenConditionFlag" unique_id=1760896186]
@@ -1868,7 +1740,6 @@ offset_right = 8.5
 offset_bottom = 7.8349
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("43_sa52e")
 
 [node name="Sprout" type="TextureRect" parent="BG_Right/Item/TextureButton/GardenConditionFlag" unique_id=778033544]
 layout_mode = 1
@@ -1888,14 +1759,12 @@ grow_vertical = 2
 position = Vector2(6.52679, 18.9344)
 rotation = 0.261799
 scale = Vector2(0.2, 0.2)
-texture = ExtResource("44_wymjr")
 centered = false
 
 [node name="Sprout" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=248303709]
 visible = false
 position = Vector2(33.2, 46.6)
 scale = Vector2(0.8, 0.753)
-texture = ExtResource("45_ojqr6")
 centered = false
 
 [node name="Layer 26" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=1683382093]
@@ -1903,7 +1772,6 @@ position = Vector2(1.7254, 2.78324)
 rotation = 0.0200588
 scale = Vector2(0.798502, 0.688042)
 skew = 0.0636601
-texture = ExtResource("46_ito2j")
 centered = false
 
 [node name="Layer 27" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=1171676489]
@@ -1911,41 +1779,35 @@ position = Vector2(6.47423, 2.98323)
 rotation = 0.0575554
 scale = Vector2(0.804995, 0.789507)
 skew = 0.171805
-texture = ExtResource("47_nu6d8")
 centered = false
 
 [node name="Rock1" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=690485425]
 position = Vector2(0.326798, 25.9344)
 rotation = -2.09265
 scale = Vector2(0.424, 0.424)
-texture = ExtResource("44_wymjr")
 centered = false
 
 [node name="Rock2" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=1134313001]
 position = Vector2(7.4268, 18.8344)
 scale = Vector2(0.382, 0.359)
-texture = ExtResource("44_wymjr")
 centered = false
 
 [node name="Rock3" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=200923083]
 position = Vector2(2.52679, 20.4344)
 rotation = 0.261799
 scale = Vector2(0.2, 0.2)
-texture = ExtResource("44_wymjr")
 centered = false
 
 [node name="Rock4" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=1941224384]
 position = Vector2(7.82679, 21.2344)
 rotation = 0.261799
 scale = Vector2(0.2, 0.2)
-texture = ExtResource("44_wymjr")
 centered = false
 
 [node name="Rock5" type="Sprite2D" parent="BG_Right/Item/TextureButton/GardenConditionFlag/Sprout" unique_id=1049254596]
 position = Vector2(3.5268, 25.2344)
 rotation = -1.83085
 scale = Vector2(0.555, 0.555)
-texture = ExtResource("48_altii")
 centered = false
 
 [node name="TextureButton2" type="TextureButton" parent="BG_Right/Item" unique_id=783228993]
@@ -1955,10 +1817,6 @@ offset_top = 14.999634
 offset_right = 275.0
 offset_bottom = 113.99963
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("31_sxpcx")
-texture_pressed = ExtResource("32_ortyp")
-texture_hover = ExtResource("32_ortyp")
-texture_click_mask = ExtResource("33_qniwh")
 script = ExtResource("5_j2mjb")
 
 [node name="TextureButton3" type="TextureButton" parent="BG_Right/Item" unique_id=1430078172]
@@ -1968,10 +1826,6 @@ offset_top = 56.999626
 offset_right = 418.68
 offset_bottom = 152.43936
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("53_wymjr")
-texture_pressed = ExtResource("54_ojqr6")
-texture_hover = ExtResource("54_ojqr6")
-texture_click_mask = ExtResource("55_ito2j")
 ignore_texture_size = true
 script = ExtResource("5_j2mjb")
 
@@ -1994,7 +1848,6 @@ offset_top = 9.0
 offset_right = 248.0
 offset_bottom = 71.0
 mouse_filter = 2
-texture = ExtResource("46_i4128")
 
 [node name="TextureRect" type="TextureRect" parent="BG_Right/Leaf" unique_id=1651814890]
 layout_mode = 0
@@ -2004,7 +1857,6 @@ offset_right = 271.0
 offset_bottom = 74.0
 pivot_offset = Vector2(21, 36)
 mouse_filter = 2
-texture = ExtResource("47_2k56d")
 
 [node name="TextureRect2" type="TextureRect" parent="BG_Right/Leaf" unique_id=1704774087]
 layout_mode = 0
@@ -2014,7 +1866,6 @@ offset_right = 251.0
 offset_bottom = 55.0
 pivot_offset = Vector2(24, 37)
 mouse_filter = 2
-texture = ExtResource("48_10pji")
 
 [node name="TextureRect3" type="TextureRect" parent="BG_Right/Leaf" unique_id=74562378]
 layout_mode = 0
@@ -2024,7 +1875,6 @@ offset_right = 204.0
 offset_bottom = 77.0
 pivot_offset = Vector2(31, 58)
 mouse_filter = 2
-texture = ExtResource("49_8optn")
 
 [node name="TextureRect4" type="TextureRect" parent="BG_Right/Leaf" unique_id=601619798]
 layout_mode = 0
@@ -2034,7 +1884,6 @@ offset_right = 121.0
 offset_bottom = 69.0
 pivot_offset = Vector2(28, 41)
 mouse_filter = 2
-texture = ExtResource("50_sch2t")
 
 [node name="TextureRect5" type="TextureRect" parent="BG_Right/Leaf" unique_id=321032719]
 layout_mode = 0
@@ -2044,7 +1893,6 @@ offset_right = 72.0
 offset_bottom = 72.0
 pivot_offset = Vector2(8, 36)
 mouse_filter = 2
-texture = ExtResource("51_63h8x")
 
 [node name="TextureRect7" type="TextureRect" parent="BG_Right/Leaf" unique_id=289554352]
 layout_mode = 0
@@ -2054,7 +1902,6 @@ offset_right = 168.0
 offset_bottom = 72.0
 pivot_offset = Vector2(20, 40)
 mouse_filter = 2
-texture = ExtResource("47_2k56d")
 
 [node name="TextureRect8" type="TextureRect" parent="BG_Right/Leaf" unique_id=2141752435]
 layout_mode = 0
@@ -2064,7 +1911,6 @@ offset_right = 54.0
 offset_bottom = 71.0
 pivot_offset = Vector2(23, 37)
 mouse_filter = 2
-texture = ExtResource("48_10pji")
 
 [node name="TextureRect9" type="TextureRect" parent="BG_Right/Leaf" unique_id=1147807541]
 layout_mode = 0
@@ -2074,7 +1920,6 @@ offset_right = 100.0
 offset_bottom = 74.0
 pivot_offset = Vector2(28, 63)
 mouse_filter = 2
-texture = ExtResource("49_8optn")
 
 [node name="TextureRect10" type="TextureRect" parent="BG_Right/Leaf" unique_id=1422292632]
 layout_mode = 0
@@ -2084,7 +1929,6 @@ offset_right = 235.0
 offset_bottom = 73.0
 pivot_offset = Vector2(33, 44)
 mouse_filter = 2
-texture = ExtResource("50_sch2t")
 
 [node name="TextureRect11" type="TextureRect" parent="BG_Right/Leaf" unique_id=1905469988]
 layout_mode = 0
@@ -2094,7 +1938,6 @@ offset_right = 228.0
 offset_bottom = 77.0
 pivot_offset = Vector2(12, 39)
 mouse_filter = 2
-texture = ExtResource("51_63h8x")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="BG_Right/Leaf" unique_id=1995342491]
 libraries/ = SubResource("AnimationLibrary_31n4o")
@@ -2111,8 +1954,6 @@ offset_right = 42.0
 offset_bottom = 436.0
 grow_horizontal = 2
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("83_tf8pn")
-texture_click_mask = ExtResource("84_mpctx")
 stretch_mode = 5
 script = SubResource("GDScript_mpctx")
 
@@ -2120,7 +1961,6 @@ script = SubResource("GDScript_mpctx")
 layout_mode = 1
 offset_right = 80.0
 offset_bottom = 80.0
-texture = ExtResource("83_tf8pn")
 stretch_mode = 2
 
 [node name="mouse" type="TextureRect" parent="BG_Right/CustomButton" unique_id=829620639]
@@ -2130,7 +1970,6 @@ offset_left = -14.0
 offset_top = -21.0
 offset_right = 94.0
 offset_bottom = 96.0
-texture = ExtResource("84_x7dp7")
 stretch_mode = 2
 
 [node name="Version" type="Label" parent="BG_Right" unique_id=862557868]
@@ -2154,7 +1993,6 @@ script = ExtResource("63_gis02")
 layout_mode = 0
 offset_right = 293.0
 offset_bottom = 150.0
-texture = ExtResource("52_63h8x")
 
 [node name="Panel" type="Panel" parent="WoodSign/TextureRect" unique_id=2062662280]
 layout_mode = 1
@@ -2178,7 +2016,6 @@ offset_top = -12.0
 offset_bottom = 12.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("54_343qg")
 theme_override_font_sizes/font_size = 20
 text = "Player"
 label_settings = SubResource("LabelSettings_xqlaa")
@@ -2192,10 +2029,6 @@ offset_top = 140.0
 offset_right = 295.0
 offset_bottom = 211.0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("53_ry5e1")
-texture_pressed = ExtResource("54_yl4bl")
-texture_hover = ExtResource("54_yl4bl")
-texture_click_mask = ExtResource("55_31n4o")
 script = ExtResource("5_j2mjb")
 
 [node name="TextureRect3" type="TextureRect" parent="WoodSign" unique_id=1690003935]
@@ -2204,7 +2037,6 @@ offset_left = 6.0
 offset_top = 200.0
 offset_right = 98.0
 offset_bottom = 240.0
-texture = ExtResource("56_b7wor")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1486086871]
 libraries/ = SubResource("AnimationLibrary_b7wor")
@@ -2224,7 +2056,6 @@ offset_bottom = 241.5
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("59_e0j7q")
-texture = ExtResource("60_343qg")
 script = ExtResource("61_pnpk5")
 
 [node name="Option" type="Control" parent="StartMenuOptionDialog" unique_id=1844448996]
@@ -2333,9 +2164,6 @@ offset_bottom = -2.5
 grow_horizontal = 2
 grow_vertical = 0
 mouse_default_cursor_shape = 2
-texture_normal = ExtResource("62_5qe3w")
-texture_pressed = ExtResource("62_5qe3w")
-texture_click_mask = ExtResource("63_xxpiq")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="StartMenuOptionDialog/Return" unique_id=878105660]
@@ -2527,7 +2355,6 @@ offset_top = -37.0
 offset_right = 94.0
 offset_bottom = 27.0
 grow_horizontal = 2
-texture = ExtResource("76_nu6d8")
 
 [node name="Label" type="Label" parent="User/Panel" unique_id=293228927]
 layout_mode = 1
@@ -2596,7 +2423,6 @@ grow_vertical = 0
 
 [node name="TextureButtonRename" type="TextureButton" parent="User/Panel/HBoxContainer" unique_id=1692958317]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/Panel/HBoxContainer/TextureButtonRename" unique_id=465898074]
@@ -2613,7 +2439,6 @@ vertical_alignment = 1
 
 [node name="TextureButtonOk" type="TextureButton" parent="User/Panel/HBoxContainer" unique_id=2142719227]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/Panel/HBoxContainer/TextureButtonOk" unique_id=1011742938]
@@ -2630,7 +2455,6 @@ vertical_alignment = 1
 
 [node name="TextureButtonDel" type="TextureButton" parent="User/Panel/HBoxContainer" unique_id=1225145302]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/Panel/HBoxContainer/TextureButtonDel" unique_id=1282864098]
@@ -2647,7 +2471,6 @@ vertical_alignment = 1
 
 [node name="TextureButtonCancel" type="TextureButton" parent="User/Panel/HBoxContainer" unique_id=4519486]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/Panel/HBoxContainer/TextureButtonCancel" unique_id=1970012816]
@@ -2736,7 +2559,6 @@ offset_top = -37.0
 offset_right = 94.0
 offset_bottom = 27.0
 grow_horizontal = 2
-texture = ExtResource("76_nu6d8")
 
 [node name="Label" type="Label" parent="User/PanelCreateNewUser" unique_id=1033461859]
 layout_mode = 1
@@ -2780,7 +2602,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 1, 0.1882353, 1)
-theme_override_fonts/font = ExtResource("54_343qg")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="User/PanelCreateNewUser" unique_id=1640849571]
 layout_mode = 1
@@ -2799,7 +2620,6 @@ theme_override_constants/separation = 50
 
 [node name="ButtonOK" type="TextureButton" parent="User/PanelCreateNewUser/HBoxContainer" unique_id=1448411939]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/PanelCreateNewUser/HBoxContainer/ButtonOK" unique_id=493310163]
@@ -2816,7 +2636,6 @@ vertical_alignment = 1
 
 [node name="ButtonCancel" type="TextureButton" parent="User/PanelCreateNewUser/HBoxContainer" unique_id=1987892322]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/PanelCreateNewUser/HBoxContainer/ButtonCancel" unique_id=331541836]
@@ -2881,7 +2700,6 @@ offset_top = -37.0
 offset_right = 94.0
 offset_bottom = 27.0
 grow_horizontal = 2
-texture = ExtResource("76_nu6d8")
 
 [node name="Label" type="Label" parent="User/PanelRenameUser" unique_id=457591794]
 layout_mode = 1
@@ -2925,7 +2743,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 1, 0.1882353, 1)
-theme_override_fonts/font = ExtResource("54_343qg")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="User/PanelRenameUser" unique_id=132121645]
 layout_mode = 1
@@ -2944,7 +2761,6 @@ theme_override_constants/separation = 50
 
 [node name="ButtonOK" type="TextureButton" parent="User/PanelRenameUser/HBoxContainer" unique_id=370260510]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/PanelRenameUser/HBoxContainer/ButtonOK" unique_id=1125473963]
@@ -2961,7 +2777,6 @@ vertical_alignment = 1
 
 [node name="ButtonCancel" type="TextureButton" parent="User/PanelRenameUser/HBoxContainer" unique_id=262208944]
 layout_mode = 2
-texture_normal = ExtResource("77_nu6d8")
 script = ExtResource("5_j2mjb")
 
 [node name="Label" type="Label" parent="User/PanelRenameUser/HBoxContainer/ButtonCancel" unique_id=736352496]
@@ -3029,6 +2844,10 @@ offset_left = -191.0
 offset_top = -178.0
 offset_right = -191.0
 offset_bottom = -178.0
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1065762043]
+
+[node name="Node2D2" type="Node2D" parent="." unique_id=1290295290]
 
 [connection signal="pressed" from="BG_Right/Menu/Button1" to="." method="_on_button_1_pressed"]
 [connection signal="pressed" from="BG_Right/Menu/Button2" to="." method="_on_button_2_pressed"]
